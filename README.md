@@ -6,6 +6,15 @@ App chạy hoàn toàn trong trình duyệt: không có máy chủ, không cần
 
 > Thông tin trong app để tham khảo, không thay chỉ định của bác sĩ.
 
+## Dùng ngay
+
+Mở **https://huihoang.github.io/MealPlanner/** trên điện thoại hoặc máy tính. Muốn cài như một app:
+
+- **iPhone:** mở bằng Safari, bấm nút Chia sẻ, chọn "Thêm vào MH chính".
+- **Android:** mở bằng Chrome, bấm ⋮, chọn "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng".
+
+Dữ liệu nằm trên từng máy, không gửi đi đâu. Điện thoại và máy tính không tự đồng bộ với nhau, muốn chuyển thì dùng file sao lưu ở mục Hồ sơ.
+
 ## Chạy app
 
 Cần Node 22 trở lên và pnpm.
@@ -23,6 +32,8 @@ pnpm preview    # xem thử bản vừa build
 ```
 
 `dist/` là trang tĩnh, đặt lên chỗ nào chạy **https** cũng được. Muốn cài app lên điện thoại và dùng khi mất mạng thì phải mở qua https (hoặc `localhost`), đây là yêu cầu của trình duyệt.
+
+Bản trên GitHub Pages tự cập nhật mỗi khi push lên `main`: [pages.yml](.github/workflows/pages.yml) chạy `pnpm check`, build rồi chép `dist/` sang nhánh `gh-pages`. Test hỏng thì trang giữ nguyên bản cũ.
 
 ## Các mục trong app
 
